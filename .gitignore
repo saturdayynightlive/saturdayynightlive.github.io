@@ -33,3 +33,9 @@ transformer_workbook.md
 transformer_implementation.md
 paper_submission_guide.md
 study_guide_2_2.md
+
+# Internal notes and private metrics (keep local, not published)
+CV_외_활동_로그.md
+DESIGN.md
+data/simply5x5_metrics.json
+.playwright-cli/
