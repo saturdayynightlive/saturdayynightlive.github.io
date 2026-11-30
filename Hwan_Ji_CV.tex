@@ -1,27 +1,35 @@
-\documentclass[10pt,a4paper]{article}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
 \usepackage{kotex}
-\usepackage[margin=1.55cm]{geometry}
-\usepackage{lmodern,microtype,enumitem,xcolor,needspace}
+\usepackage[left=1.9cm,right=1.9cm,top=1.6cm,bottom=1.6cm]{geometry}
+\usepackage{microtype,enumitem,xcolor,needspace}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Hwan Ji - Curriculum Vitae},pdfauthor={Hwan Ji}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\setlist[itemize]{leftmargin=1.2em,nosep,topsep=3pt,itemsep=1pt}
+\raggedright
+\linespread{0.94}
+\setlength{\emergencystretch}{1em}
+\setlist[itemize]{leftmargin=1.25em,nosep,topsep=3pt,itemsep=1pt}
 \definecolor{muted}{gray}{0.35}
-\newcommand{\cvsection}[1]{\par\addvspace{11pt}\Needspace{5\baselineskip}
-  {\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{5pt}}
-\newcommand{\entry}[2]{\par\noindent\textbf{#1}\hfill{\small\color{muted}#2}\par}
+\newcommand{\cvsection}[1]{\par\addvspace{7pt}\Needspace{5\baselineskip}
+  {\fontsize{12}{14}\selectfont\bfseries #1}\par\vspace{2pt}\hrule height 0.4pt\vspace{4pt}}
+\newlength{\datewidth}
+\newcommand{\entry}[2]{\par\noindent
+  \settowidth{\datewidth}{{\small #2}}%
+  \parbox[t]{\dimexpr\linewidth-\datewidth-1em\relax}{\raggedright\textbf{#1}}\hfill%
+  {\small\color{muted}#2}\par}
 \begin{document}
 \begin{center}
-{\LARGE\bfseries Hwan Ji}\\[5pt]
+{\fontsize{22}{25}\selectfont\bfseries Hwan Ji}\\[4pt]
+{\small
 \href{mailto:saturdayynightlive@snu.ac.kr}{saturdayynightlive@snu.ac.kr}
 \enspace$\cdot$\enspace
 \href{https://github.com/saturdayynightlive}{github.com/saturdayynightlive}
 \enspace$\cdot$\enspace
-\href{https://saturdayynightlive.github.io}{saturdayynightlive.github.io}
+\href{https://saturdayynightlive.github.io}{saturdayynightlive.github.io}}
 \end{center}
 \vspace{-5pt}
 
@@ -29,13 +37,13 @@
 \entry{Seoul National University}{Mar. 2025 -- Feb. 2029 (expected)}
 B.S., Computer Science and Engineering\\
 College of Liberal Studies (자유전공학부) \hfill Seoul, South Korea
-\vspace{5pt}
+\vspace{4pt}
 \entry{Daejeon Dongsin Science High School}{Mar. 2022 -- Jan. 2025}
 
 \cvsection{Experience}
 \entry{Incoming Research Intern \textnormal{--- DSAIL, KAIST}}{Dec. 2026 -- Feb. 2027}
 Advisor: Prof. Chanyoung Park\par
-\vspace{5pt}
+\vspace{4pt}
 \entry{AI Engineering Intern \textnormal{--- IntelliSys, Seoul}}{Sep. 2026 -- Dec. 2026}
 \begin{itemize}
 \item Built a RAG application from scratch for research-administration queries, covering regulatory document processing, retrieval, source-linked answers, and an interface for inspecting evidence.
@@ -50,7 +58,7 @@ Advisor: Prof. Chanyoung Park\par
 \item Reached \textbf{1,620 total App Store downloads} as of Nov. 5, 2026.
 \item Selected for SNU's Spring 2026 Computer Programming Extra Project showcase.
 \end{itemize}
-\vspace{5pt}
+\vspace{4pt}
 \entry{Tram Route Modeling \textnormal{--- High-School Team Project}}{2022}
 Led data preparation, visualization, and logistic regression modeling of whether proposed Daejeon tram routes pass through administrative districts, using R and Python.
 
@@ -61,7 +69,7 @@ Led data preparation, visualization, and logistic regression modeling of whether
 \cvsection{Teaching}
 \entry{Teaching Assistant \textnormal{--- Basic Computing: First Adventures in Computing, SNU}}{Sep. 2026 -- Dec. 2026}
 Tutor students one-on-one in programming and debugging; give feedback on project proposals and presentations.
-\vspace{5pt}
+\vspace{4pt}
 \entry{Teaching Assistant \textnormal{--- Freshman Seminar, SNU}}{Mar. 2026 -- Jun. 2026}
 Guided first-year students through discussions and collaborative assignments on research safety.
 
