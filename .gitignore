@@ -1,0 +1,41 @@
+# Large/personal files
+.DS_Store
+~2024.zip
+transcript.pdf
+book1.pdf
+학부_과목_학점_정리_강조.xlsx
+roadmap.xlsx
+personal(donotcommit)/
+Lab12 Vibe Coding with GitHub Pages.pdf
+증명사진.jpg
+
+# OMC state
+.omc/
+
+# App Store Connect report scratch files
+reports/
+tmp/
+*.csv.gz
+*.txt.gz
+__pycache__/
+*.pyc
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+
+# Private study materials (encrypted into docs/index.html)
+career_roadmap.md
+summer_2026.md
+transformer_concepts.md
+transformer_workbook.md
+transformer_implementation.md
+paper_submission_guide.md
+study_guide_2_2.md
+
+# Internal notes and private metrics (keep local, not published)
+CV_외_활동_로그.md
+DESIGN.md
+data/simply5x5_metrics.json
+.playwright-cli/
